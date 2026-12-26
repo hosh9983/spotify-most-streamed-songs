@@ -1,6 +1,6 @@
 # Most-streamed songs on Spotify
 
-Total and daily Spotify streams on **2026-12-25** (UTC) of the 103 songs in [`tracks.txt`](tracks.txt). Updated once a day. Only the tracked songs are ranked: this is not a ranking of every song on Spotify.
+Total and daily Spotify streams on **2026-12-26** (UTC) of the 103 songs in [`tracks.txt`](tracks.txt). Updated once a day. Only the tracked songs are ranked: this is not a ranking of every song on Spotify.
 
 Total streams is the play count Spotify shows for the song, counted since its release. Daily streams is that count minus the same song's count one day earlier, and 7-day streams the same over seven days; — means there is no figure: no earlier count to compare with yet, a count below 1,000 plays (which Spotify shows as 0), or a change that is not streams, such as the counts of two different releases of the song (the notes under the daily table say which). Spotify refreshes play counts roughly once a day, not at the moment this tracker reads them: if a count was not refreshed in between, that day shows 0 and the next day covers two days.
 
@@ -10,163 +10,163 @@ Total streams is the play count Spotify shows for the song, counted since its re
 
 | # | Song | Artist | Total streams | Daily streams | 7-day streams |
 |--:|:--|:--|--:|--:|--:|
-| 1 | [ReawakeR (feat. Felix of Stray Kids)](https://open.spotify.com/track/2rOUaQ1TGj7wZdHdn9UgTL) | LiSA, Felix of Stray Kids | 115,299,891 | 69,136 | 464,076 |
-| 2 | [Unfair (Felix)](https://open.spotify.com/track/15fpZUMOQD9ONTjxITFXFT) | Stray Kids | 97,821,074 | 59,447 | 378,418 |
-| 3 | [Railway (Bang Chan)](https://open.spotify.com/track/3sN9AWbeDXQ0AeRlfyriX2) | Stray Kids | 85,762,327 | 46,635 | 324,389 |
-| 4 | [Mirror Mirror](https://open.spotify.com/track/59WuWdDH06AYXgdoMENEa3) | F.HERO, MILLI, Changbin | 82,969,172 | 20,574 | 149,925 |
-| 5 | [Truman (HAN & Felix)](https://open.spotify.com/track/4DEbsCe0w8CrwdMm8WpdzO) | Stray Kids | 77,385,890 | 49,593 | 317,437 |
-| 6 | [So Good (Hyunjin)](https://open.spotify.com/track/18CEEhZoQBHBiGfGANm0zJ) | Stray Kids | 72,059,066 | 34,448 | 233,163 |
-| 7 | [ESCAPE (Bang Chan & Hyunjin)](https://open.spotify.com/track/5v6c5XtD3zKPvgUknF7h9K) | Stray Kids | 71,951,194 | 51,669 | 350,344 |
-| 8 | [Rush (feat. PinkPantheress & Hyunjin of Stray Kids)](https://open.spotify.com/track/12qq70vp6hMUikpAyeyDPc) | Troye Sivan, PinkPantheress, Hyunjin | 69,772,507 | 38,405 | 219,752 |
-| 9 | [Hold my hand (HAN)](https://open.spotify.com/track/6U9CTAof4KBnyzDt8OYY75) | Stray Kids | 65,270,004 | 47,825 | 312,934 |
-| 10 | [Youth (Lee Know)](https://open.spotify.com/track/6fOLPHRGb6putSY6xFk45t) | Stray Kids | 61,274,954 | 43,716 | 284,420 |
-| 11 | [Deep end (Felix)](https://open.spotify.com/track/3VMeAc0SlgLaS9RzA8TSxH) | Stray Kids | 59,210,282 | 21,963 | 140,963 |
-| 12 | [HALLUCINATION (I.N)](https://open.spotify.com/track/6tVyzdoIKEtPQmhC1oZB7d) | Stray Kids | 55,601,602 | 33,098 | 208,774 |
-| 13 | [Maknae On Top (I.N)](https://open.spotify.com/track/1J0qupz0gVGSB5jcRY35tL) | Stray Kids, I.N, Bang Chan, Changbin | 55,541,332 | 25,851 | 194,445 |
-| 14 | [Drive (Bang Chan, Lee Know)](https://open.spotify.com/track/0hLvtmoexLKl14LrzxOYRt) | Stray Kids | 52,919,162 | 23,187 | 147,298 |
-| 15 | [Limbo (Lee Know)](https://open.spotify.com/track/0nuXhivBOFDiriWCpdyU93) | Stray Kids | 51,041,192 | 23,290 | 151,717 |
-| 16 | [CINEMA (Lee Know & Seungmin)](https://open.spotify.com/track/2StQuhn6KdemQlwsvLgwBy) | Stray Kids | 48,961,622 | 39,335 | 268,538 |
-| 17 | [Burnin’ Tires (Changbin & I.N)](https://open.spotify.com/track/4Sz5KwMxHQnJPf64wJW5aq) | Stray Kids | 47,794,325 | 33,561 | 214,513 |
-| 18 | [Here Always](https://open.spotify.com/track/2WdnAdw7zpgU0FRkGiRV8n) | Seungmin | 46,137,220 | 11,642 | 73,184 |
-| 19 | [As we are (Seungmin)](https://open.spotify.com/track/1QhF4HWFQ3YFzFOuWUpDP0) | Stray Kids | 41,269,406 | 24,704 | 165,574 |
-| 20 | [Connected (Bang Chan)](https://open.spotify.com/track/5iEXsQlfmHmw6GE46lM0Pl) | Stray Kids | 40,174,339 | 12,257 | 84,618 |
-| 21 | [ULTRA (Changbin)](https://open.spotify.com/track/7kgRKpUaw2kQOAUL5XyxLP) | Stray Kids | 38,903,358 | 18,795 | 127,018 |
-| 22 | [i hate to admit (Bang Chan)](https://open.spotify.com/track/6Yg9E0Pm1sgtbzeZBuZN08) | Stray Kids | 38,367,197 | 19,661 | 132,754 |
-| 23 | [Stars and Raindrops (Seungmin)](https://open.spotify.com/track/5kFGqKqHzVVMMI7V7uoID1) | Stray Kids | 35,872,521 | 14,766 | 100,280 |
-| 24 | [Up All Night (Bang Chan, Changbin, Felix, Seungmin)](https://open.spotify.com/track/0bxB5Jie9fGKTIibfYVfei) | Stray Kids | 34,150,537 | 16,103 | 107,816 |
-| 25 | [Phobia](https://open.spotify.com/track/4LMJ8X3a5hNA508YBUJnie) | Seungmin | 33,113,200 | 22,965 | 179,301 |
-| 26 | [Because (Changbin, Felix)](https://open.spotify.com/track/1Iu7bqGwYVB6OGq4uLt2ak) | Stray Kids | 31,054,455 | 14,969 | 95,995 |
-| 27 | [ice.cream (Hyunjin)](https://open.spotify.com/track/07x9Jr01lqjlFycZsfKBae) | Stray Kids | 29,091,429 | 12,599 | 88,732 |
-| 28 | [miss you (Hyunjin)](https://open.spotify.com/track/1BwFLLe233S6HR1ravS3yi) | Stray Kids | 28,315,214 | 12,565 | 89,867 |
-| 29 | [Alien (HAN)](https://open.spotify.com/track/3czfvJgfEDfBT5OKA5qAU5) | Stray Kids | 26,786,402 | 15,543 | 111,012 |
-| 30 | [Love Untold (Hyunjin)](https://open.spotify.com/track/1SrsEuRiRoopW2pZDaHgVA) | Stray Kids | 26,785,208 | 10,681 | 74,059 |
-| 31 | [DOODLE (Changbin)](https://open.spotify.com/track/786A4mxiKmPGHA7z7dPA9K) | Stray Kids | 26,531,655 | 6,061 | 40,089 |
-| 32 | [I GOT IT (HAN)](https://open.spotify.com/track/4atsZkGtoHHPugKK5wzAE1) | Stray Kids | 24,867,785 | 10,784 | 77,548 |
-| 33 | [ZONE (Bang Chan, Changbin, HAN)](https://open.spotify.com/track/56ZpFy1kLsXwtbHWX1CgJ4) | Stray Kids | 24,470,479 | 8,327 | 55,062 |
-| 34 | [back to life](https://open.spotify.com/track/0JvJ526shHypEYoxFuU54V) | HAN | 24,174,891 | 85,396 | — |
-| 35 | [Hug Me (I.N)](https://open.spotify.com/track/5gXUFmE5AKFiInKyHVVEnL) | Stray Kids | 23,807,495 | 7,920 | 54,427 |
-| 36 | [RUN (HAN)](https://open.spotify.com/track/4jjaOnFqtAyiYmP7PdTJbO) | Stray Kids | 22,458,066 | 9,162 | 65,416 |
-| 37 | [Close (HAN)](https://open.spotify.com/track/7jcpg7osgYWffx9LmLEoZ4) | Stray Kids | 22,025,584 | 10,561 | 74,410 |
-| 38 | [Wish You Back (HAN)](https://open.spotify.com/track/1ifB8sqR8gd09DSEloo4Du) | Stray Kids | 21,601,178 | 11,117 | 83,645 |
-| 39 | [Streetlight (Changbin Feat. Bang Chan)](https://open.spotify.com/track/1Z6NmeYIfN4e8TuEYLFTKL) | Stray Kids | 21,013,343 | 8,141 | 53,836 |
-| 40 | [HaPpY (HAN)](https://open.spotify.com/track/2KHgPAJycXwbZ2S1xuUT9T) | Stray Kids | 18,254,038 | 9,363 | 66,033 |
-| 41 | [Piece of a Puzzle (Changbin, Seungmin)](https://open.spotify.com/track/56uBQujWiOiFMFg1R3TZUJ) | Stray Kids | 17,948,904 | 8,664 | 55,278 |
-| 42 | [Destiny](https://open.spotify.com/track/0eIk5JEHEkVcVrIObqd63v) | Seungmin | 16,828,547 | 8,609 | 67,664 |
-| 43 | [GENIE](https://open.spotify.com/track/3B1kVUGFALavXUt8s9L65V) | HAN, Felix, I.N | 15,751,761 | 17,629 | 132,689 |
-| 44 | [Slow It Down](https://open.spotify.com/track/381koCmG9eapKdQcRnlRJO) | Felix | 15,177,489 | 73,985 | 500,008 |
-| 45 | [Close to You](https://open.spotify.com/track/6JWBfjrCBDXKtFM1ViEAYU) | Seungmin | 14,891,775 | 8,274 | 54,510 |
-| 46 | [START!](https://open.spotify.com/track/4fdxYCWRK0YXkxepMKsCDG) | Lee Know, Seungmin, I.N | 14,722,661 | 10,961 | 96,198 |
-| 47 | [Updraft](https://open.spotify.com/track/6R5DcaBpYwKdscbXLrzKD3) | HAN | 14,118,499 | 19,639 | 161,695 |
-| 48 | [My Destiny](https://open.spotify.com/track/1HYUurIQFLGkgBqE8fd7XH) | Seungmin | 12,746,365 | 10,714 | 76,919 |
-| 49 | [VAY (feat. Changbin)](https://open.spotify.com/track/1V3Zn1TUGzYui1WCVa04ES) | ITZY, Changbin | 11,726,195 | 6,650 | 66,520 |
-| 50 | [LOVER](https://open.spotify.com/track/0Y3PfZNRWl9x1sR50310x0) | Stray Kids | 10,962,092 | 63,006 | 396,322 |
-| 51 | [can't love (feat. HAN (Stray Kids))](https://open.spotify.com/track/1ZuQU3QRHK6NERlaStE0kJ) | can't be blue, HAN | 9,647,269 | 25,232 | 208,785 |
-| 52 | [All I Want Is You (Would You Marry Me? : Original Television Soundtrack)](https://open.spotify.com/track/0x2UMXeCj1in1Q8Zs588lh) | Seungmin | 8,604,472 | 8,851 | 59,315 |
-| 53 | [Roman Empire](https://open.spotify.com/track/5iYtGMxoTGFGJJtNGefnxt) | Stray Kids | 8,032,653 | 37,850 | 258,414 |
-| 54 | [Let It Show](https://open.spotify.com/track/7rw9yCuNFOqWT0P7rOywgA) | HAN | 7,671,162 | 12,623 | 101,245 |
-| 55 | [REV IT UP](https://open.spotify.com/track/4SRazOO5fe9euHlRcCajIs) | Stray Kids | 7,575,980 | 21,924 | 146,470 |
-| 56 | [Raining stars](https://open.spotify.com/track/2PloaQw7yKtblu7k2UGU2f) | Stray Kids | 6,937,054 | 31,223 | — |
-| 57 | [NO RETURN](https://open.spotify.com/track/0NGsyPI6OaToB8UJVUCOCE) | I.N | 6,525,952 | 70,978 | 535,713 |
-| 58 | [R&B ME](https://open.spotify.com/track/2wM7umhsdzsrJXg9E8kMMA) | JUN. K, Changbin of Stray Kids | 6,398,719 | 4,586 | — |
-| 59 | [Middle School 2nd Year (Respect Everyone's Universe)](https://open.spotify.com/track/54JLvGY4q0rsPjbMVvX8HJ) | Kim Chang-Wan, Changbin | 5,496,738 | 2,002 | 17,949 |
-| 60 | [Goodbye](https://open.spotify.com/track/0QMz125TrfcQgIw52A3b7a) | Stray Kids | 5,329,341 | 25,711 | 178,510 |
-| 61 | [BABY](https://open.spotify.com/track/5hfqzdorco41BCVvJJFQfl) | Stray Kids | 5,182,071 | 21,072 | 157,099 |
-| 62 | [You…Like the wind](https://open.spotify.com/track/1GSWFtZVqnu7iIZPT8ovDM) | Yoon Jisung, Changbin | 4,612,158 | 2,267 | 22,610 |
-| 63 | [ReawakeR -English TV ver.- (feat. Felix of Stray Kids)](https://open.spotify.com/track/0EeObg84Go4u3JxB7PUwmp) | LiSA, Felix | 4,529,697 | 3,755 | 23,473 |
-| 64 | [MIC&BRUSH](https://open.spotify.com/track/3h6kvdDczFSkIrcEOdRyTE) | Stray Kids | 4,518,487 | 22,031 | 160,562 |
-| 65 | [Don’t Say](https://open.spotify.com/track/7vWb889LhNVjIqji3lJZNb) | Stray Kids | 4,464,277 | 22,581 | 163,257 |
-| 66 | [The Little Things](https://open.spotify.com/track/6qY41KgIJAaEkWq80mx0vw) | Stray Kids | 3,736,302 | 14,698 | — |
-| 67 | [Into The Current](https://open.spotify.com/track/0q6r12Fp0O4uzBUTMBMxre) | Stray Kids | 3,681,378 | 17,762 | — |
-| 68 | [Still here](https://open.spotify.com/track/1bpPBNlzoK8ihJ8C2p8ZhX) | Stray Kids | 3,209,508 | 12,958 | — |
-| 69 | [Limbo (Live)](https://open.spotify.com/track/2khETXPMAQ4noxnk6vd82T) | Stray Kids | 2,974,388 | 15,126 | — |
-| 70 | [PERFUME](https://open.spotify.com/track/0N29SZJG3H51ykVwPFmsLc) | Stray Kids | 2,844,503 | 13,309 | 96,730 |
-| 71 | [FOR.EVER](https://open.spotify.com/track/5grpTgUmaIpFr0wOqELYgG) | Seungmin | 2,735,131 | 50,895 | 400,225 |
-| 72 | [My Name](https://open.spotify.com/track/0RXXnzoq8YjYVySeU8aQ9c) | Stray Kids | 2,700,366 | 11,084 | — |
-| 73 | [GUILTY PLEASURE](https://open.spotify.com/track/2juf9ePyItPtxRikXNIuI6) | I.N | 2,296,875 | 17,879 | 129,021 |
-| 74 | [Hug Me (Live)](https://open.spotify.com/track/0ZodePAbTlCnYHG4unq4yP) | Stray Kids | 1,720,724 | 5,419 | — |
-| 75 | [Want so BAD](https://open.spotify.com/track/0D8MhhwPxTOxsJpX4HiDI3) | Stray Kids | 1,552,943 | 150,059 | — |
-| 76 | [Here Always - Instrumental](https://open.spotify.com/track/6W0opcAxxH4LmLjiyafIyl) | Seungmin | 1,131,310 | 598 | 3,262 |
-| 77 | [VOLCANO](https://open.spotify.com/track/6KT5T2Y0aMq0cNqN4ZoRMw) | Stray Kids | 1,121,472 | 106,517 | — |
-| 78 | [START! - Instrumental](https://open.spotify.com/track/7xUu5XhIGzuZspFp5v3VqG) | Lee Know, Seungmin, I.N | 1,003,695 | 1,615 | 12,804 |
-| 79 | [Maybe](https://open.spotify.com/track/3XtZ4hCw04HRpB28qYCrIo) | Stray Kids | 888,048 | 79,456 | — |
-| 80 | [Quill Pen](https://open.spotify.com/track/2898PUPdQBY8LxKteqvdjq) | Hyunjin | 848,764 | 95,014 | — |
-| 81 | [DANG](https://open.spotify.com/track/7uhtPHuXYk69hypq59c4dE) | Hyunjin | 771,076 | 224,328 | — |
-| 82 | [Miserable (You & Me)](https://open.spotify.com/track/1XyBOzoCoPWieVz47Htbna) | Stray Kids | 769,617 | 72,148 | — |
-| 83 | [13](https://open.spotify.com/track/45w4ijATlRDIU5ron6YLB6) | Stray Kids | 736,399 | 64,795 | — |
-| 84 | [Hold On](https://open.spotify.com/track/6IuZVQKAE0H2Upm99CccqF) | Stray Kids | 720,200 | 62,476 | — |
-| 85 | [Contradicting](https://open.spotify.com/track/4zEbYpr9IaB8ixXxb3mlaM) | Stray Kids | 709,981 | 66,480 | — |
-| 86 | [Eternity](https://open.spotify.com/track/6fbliJaO2douc0crdDpsC8) | Stray Kids | 672,428 | 66,298 | — |
-| 87 | [Close to You - Instrumental](https://open.spotify.com/track/0xPvtBJUdCkmpsrZlRgzlK) | Seungmin | 640,177 | 466 | 2,720 |
-| 88 | [untitled](https://open.spotify.com/track/38G937BIrO9oyFwxqX45sR) | I.N, Hyunjin | 618,370 | 55,051 | — |
-| 89 | [Snain](https://open.spotify.com/track/651ldU9ecj9spcGNPhSBYE) | Changbin, Felix, Seungmin | 590,882 | 51,725 | — |
-| 90 | [long for you](https://open.spotify.com/track/5VaIUPIOxXa9BpgyuAdVOe) | Stray Kids | 588,595 | 51,513 | — |
-| 91 | [All I Want Is You (Would You Marry Me? : Original Television Soundtrack) (Instrumental)](https://open.spotify.com/track/4a1iTLDaPc2zr4aFytWdlk) | Seungmin | 568,951 | 282 | 2,488 |
-| 92 | [Human](https://open.spotify.com/track/39XDNXUTdqRsVVp8yVSxub) | HAN | 551,674 | 62,426 | — |
-| 93 | [Phobia - Inst.](https://open.spotify.com/track/7csvC3x3v0I71Wx0RVcWNQ) | Seungmin | 550,247 | 515 | 6,089 |
-| 94 | [hey you](https://open.spotify.com/track/21yi7rUSpIbfFPzPJ0Bv6x) | Stray Kids | 550,175 | 53,717 | — |
-| 95 | [Updraft - Instrumental](https://open.spotify.com/track/7qWwaYtPNXos5svnSWM7M8) | HAN | 543,446 | 746 | 6,262 |
-| 96 | [1, 2, 3, 4, 5](https://open.spotify.com/track/2tiBhQuWi6A7EZBPfCEBqz) | HAN, BAE | 538,301 | 50,386 | — |
-| 97 | [Black Hole](https://open.spotify.com/track/5CCokmDlqgMI5t2OXOG5mE) | Stray Kids | 512,974 | 41,438 | — |
-| 98 | [Respirator](https://open.spotify.com/track/4UTDwgAB3ouXwD2HuKsos4) | HAN, Seungmin | 506,596 | 46,829 | — |
-| 99 | [ReawakeR -Instrumental- (feat. Felix of Stray Kids)](https://open.spotify.com/track/7rEuqqvCbycwOfXy4lKBMp) | LiSA, Felix | 504,456 | 494 | 3,095 |
-| 100 | [Let It Show (Instrumental)](https://open.spotify.com/track/7DtkUGsPCKRRGXbWyaOE4M) | HAN | 417,362 | 599 | 9,901 |
+| 1 | [ReawakeR (feat. Felix of Stray Kids)](https://open.spotify.com/track/2rOUaQ1TGj7wZdHdn9UgTL) | LiSA, Felix of Stray Kids | 115,362,361 | 62,470 | 457,592 |
+| 2 | [Unfair (Felix)](https://open.spotify.com/track/15fpZUMOQD9ONTjxITFXFT) | Stray Kids | 97,875,212 | 54,138 | 378,610 |
+| 3 | [Railway (Bang Chan)](https://open.spotify.com/track/3sN9AWbeDXQ0AeRlfyriX2) | Stray Kids | 85,805,982 | 43,655 | 321,176 |
+| 4 | [Mirror Mirror](https://open.spotify.com/track/59WuWdDH06AYXgdoMENEa3) | F.HERO, MILLI, Changbin | 82,988,429 | 19,257 | 144,959 |
+| 5 | [Truman (HAN & Felix)](https://open.spotify.com/track/4DEbsCe0w8CrwdMm8WpdzO) | Stray Kids | 77,431,354 | 45,464 | 316,718 |
+| 6 | [So Good (Hyunjin)](https://open.spotify.com/track/18CEEhZoQBHBiGfGANm0zJ) | Stray Kids | 72,091,019 | 31,953 | 230,762 |
+| 7 | [ESCAPE (Bang Chan & Hyunjin)](https://open.spotify.com/track/5v6c5XtD3zKPvgUknF7h9K) | Stray Kids | 71,997,825 | 46,631 | 346,027 |
+| 8 | [Rush (feat. PinkPantheress & Hyunjin of Stray Kids)](https://open.spotify.com/track/12qq70vp6hMUikpAyeyDPc) | Troye Sivan, PinkPantheress, Hyunjin | 69,806,513 | 34,006 | 223,875 |
+| 9 | [Hold my hand (HAN)](https://open.spotify.com/track/6U9CTAof4KBnyzDt8OYY75) | Stray Kids | 65,315,086 | 45,082 | 316,416 |
+| 10 | [Youth (Lee Know)](https://open.spotify.com/track/6fOLPHRGb6putSY6xFk45t) | Stray Kids | 61,314,217 | 39,263 | 284,621 |
+| 11 | [Deep end (Felix)](https://open.spotify.com/track/3VMeAc0SlgLaS9RzA8TSxH) | Stray Kids | 59,230,081 | 19,799 | 140,292 |
+| 12 | [HALLUCINATION (I.N)](https://open.spotify.com/track/6tVyzdoIKEtPQmhC1oZB7d) | Stray Kids | 55,631,867 | 30,265 | 207,506 |
+| 13 | [Maknae On Top (I.N)](https://open.spotify.com/track/1J0qupz0gVGSB5jcRY35tL) | Stray Kids, I.N, Bang Chan, Changbin | 55,564,859 | 23,527 | 181,719 |
+| 14 | [Drive (Bang Chan, Lee Know)](https://open.spotify.com/track/0hLvtmoexLKl14LrzxOYRt) | Stray Kids | 52,940,039 | 20,877 | 147,886 |
+| 15 | [Limbo (Lee Know)](https://open.spotify.com/track/0nuXhivBOFDiriWCpdyU93) | Stray Kids | 51,061,705 | 20,513 | 151,484 |
+| 16 | [CINEMA (Lee Know & Seungmin)](https://open.spotify.com/track/2StQuhn6KdemQlwsvLgwBy) | Stray Kids | 48,997,924 | 36,302 | 265,838 |
+| 17 | [Burnin’ Tires (Changbin & I.N)](https://open.spotify.com/track/4Sz5KwMxHQnJPf64wJW5aq) | Stray Kids | 47,824,506 | 30,181 | 213,623 |
+| 18 | [Here Always](https://open.spotify.com/track/2WdnAdw7zpgU0FRkGiRV8n) | Seungmin | 46,148,102 | 10,882 | 72,602 |
+| 19 | [As we are (Seungmin)](https://open.spotify.com/track/1QhF4HWFQ3YFzFOuWUpDP0) | Stray Kids | 41,292,268 | 22,862 | 163,808 |
+| 20 | [Connected (Bang Chan)](https://open.spotify.com/track/5iEXsQlfmHmw6GE46lM0Pl) | Stray Kids | 40,185,816 | 11,477 | 83,580 |
+| 21 | [ULTRA (Changbin)](https://open.spotify.com/track/7kgRKpUaw2kQOAUL5XyxLP) | Stray Kids | 38,920,238 | 16,880 | 125,434 |
+| 22 | [i hate to admit (Bang Chan)](https://open.spotify.com/track/6Yg9E0Pm1sgtbzeZBuZN08) | Stray Kids | 38,385,618 | 18,421 | 130,561 |
+| 23 | [Stars and Raindrops (Seungmin)](https://open.spotify.com/track/5kFGqKqHzVVMMI7V7uoID1) | Stray Kids | 35,885,619 | 13,098 | 96,429 |
+| 24 | [Up All Night (Bang Chan, Changbin, Felix, Seungmin)](https://open.spotify.com/track/0bxB5Jie9fGKTIibfYVfei) | Stray Kids | 34,165,128 | 14,591 | 106,224 |
+| 25 | [Phobia](https://open.spotify.com/track/4LMJ8X3a5hNA508YBUJnie) | Seungmin | 33,133,669 | 20,469 | 164,201 |
+| 26 | [Because (Changbin, Felix)](https://open.spotify.com/track/1Iu7bqGwYVB6OGq4uLt2ak) | Stray Kids | 31,067,533 | 13,078 | 95,563 |
+| 27 | [ice.cream (Hyunjin)](https://open.spotify.com/track/07x9Jr01lqjlFycZsfKBae) | Stray Kids | 29,102,469 | 11,040 | 87,028 |
+| 28 | [miss you (Hyunjin)](https://open.spotify.com/track/1BwFLLe233S6HR1ravS3yi) | Stray Kids | 28,327,322 | 12,108 | 88,963 |
+| 29 | [Alien (HAN)](https://open.spotify.com/track/3czfvJgfEDfBT5OKA5qAU5) | Stray Kids | 26,800,740 | 14,338 | 109,924 |
+| 30 | [Love Untold (Hyunjin)](https://open.spotify.com/track/1SrsEuRiRoopW2pZDaHgVA) | Stray Kids | 26,794,571 | 9,363 | 72,679 |
+| 31 | [DOODLE (Changbin)](https://open.spotify.com/track/786A4mxiKmPGHA7z7dPA9K) | Stray Kids | 26,537,026 | 5,371 | 39,552 |
+| 32 | [I GOT IT (HAN)](https://open.spotify.com/track/4atsZkGtoHHPugKK5wzAE1) | Stray Kids | 24,877,502 | 9,717 | 76,004 |
+| 33 | [ZONE (Bang Chan, Changbin, HAN)](https://open.spotify.com/track/56ZpFy1kLsXwtbHWX1CgJ4) | Stray Kids | 24,477,786 | 7,307 | 54,080 |
+| 34 | [back to life](https://open.spotify.com/track/0JvJ526shHypEYoxFuU54V) | HAN | 24,253,388 | 78,497 | 598,805 |
+| 35 | [Hug Me (I.N)](https://open.spotify.com/track/5gXUFmE5AKFiInKyHVVEnL) | Stray Kids | 23,814,603 | 7,108 | 53,641 |
+| 36 | [RUN (HAN)](https://open.spotify.com/track/4jjaOnFqtAyiYmP7PdTJbO) | Stray Kids | 22,466,001 | 7,935 | 63,741 |
+| 37 | [Close (HAN)](https://open.spotify.com/track/7jcpg7osgYWffx9LmLEoZ4) | Stray Kids | 22,034,641 | 9,057 | 72,699 |
+| 38 | [Wish You Back (HAN)](https://open.spotify.com/track/1ifB8sqR8gd09DSEloo4Du) | Stray Kids | 21,610,410 | 9,232 | 80,984 |
+| 39 | [Streetlight (Changbin Feat. Bang Chan)](https://open.spotify.com/track/1Z6NmeYIfN4e8TuEYLFTKL) | Stray Kids | 21,020,731 | 7,388 | 53,325 |
+| 40 | [HaPpY (HAN)](https://open.spotify.com/track/2KHgPAJycXwbZ2S1xuUT9T) | Stray Kids | 18,262,039 | 8,001 | 64,420 |
+| 41 | [Piece of a Puzzle (Changbin, Seungmin)](https://open.spotify.com/track/56uBQujWiOiFMFg1R3TZUJ) | Stray Kids | 17,957,626 | 8,722 | 56,720 |
+| 42 | [Destiny](https://open.spotify.com/track/0eIk5JEHEkVcVrIObqd63v) | Seungmin | 16,835,933 | 7,386 | 63,035 |
+| 43 | [GENIE](https://open.spotify.com/track/3B1kVUGFALavXUt8s9L65V) | HAN, Felix, I.N | 15,767,080 | 15,319 | 122,523 |
+| 44 | [Slow It Down](https://open.spotify.com/track/381koCmG9eapKdQcRnlRJO) | Felix | 15,244,480 | 66,991 | 489,847 |
+| 45 | [Close to You](https://open.spotify.com/track/6JWBfjrCBDXKtFM1ViEAYU) | Seungmin | 14,899,458 | 7,683 | 53,328 |
+| 46 | [START!](https://open.spotify.com/track/4fdxYCWRK0YXkxepMKsCDG) | Lee Know, Seungmin, I.N | 14,732,859 | 10,198 | 83,696 |
+| 47 | [Updraft](https://open.spotify.com/track/6R5DcaBpYwKdscbXLrzKD3) | HAN | 14,136,159 | 17,660 | 146,994 |
+| 48 | [My Destiny](https://open.spotify.com/track/1HYUurIQFLGkgBqE8fd7XH) | Seungmin | 12,756,195 | 9,830 | 72,506 |
+| 49 | [VAY (feat. Changbin)](https://open.spotify.com/track/1V3Zn1TUGzYui1WCVa04ES) | ITZY, Changbin | 11,731,470 | 5,275 | 59,486 |
+| 50 | [LOVER](https://open.spotify.com/track/0Y3PfZNRWl9x1sR50310x0) | Stray Kids | 11,014,774 | 52,682 | 397,159 |
+| 51 | [can't love (feat. HAN (Stray Kids))](https://open.spotify.com/track/1ZuQU3QRHK6NERlaStE0kJ) | can't be blue, HAN | 9,669,578 | 22,309 | 194,576 |
+| 52 | [All I Want Is You (Would You Marry Me? : Original Television Soundtrack)](https://open.spotify.com/track/0x2UMXeCj1in1Q8Zs588lh) | Seungmin | 8,612,798 | 8,326 | 58,663 |
+| 53 | [Roman Empire](https://open.spotify.com/track/5iYtGMxoTGFGJJtNGefnxt) | Stray Kids | 8,065,697 | 33,044 | 251,118 |
+| 54 | [Let It Show](https://open.spotify.com/track/7rw9yCuNFOqWT0P7rOywgA) | HAN | 7,682,202 | 11,040 | 91,771 |
+| 55 | [REV IT UP](https://open.spotify.com/track/4SRazOO5fe9euHlRcCajIs) | Stray Kids | 7,594,946 | 18,966 | 144,005 |
+| 56 | [Raining stars](https://open.spotify.com/track/2PloaQw7yKtblu7k2UGU2f) | Stray Kids | 6,965,614 | 28,560 | — |
+| 57 | [NO RETURN](https://open.spotify.com/track/0NGsyPI6OaToB8UJVUCOCE) | I.N | 6,590,820 | 64,868 | 507,894 |
+| 58 | [R&B ME](https://open.spotify.com/track/2wM7umhsdzsrJXg9E8kMMA) | JUN. K, Changbin of Stray Kids | 6,402,911 | 4,192 | 37,776 |
+| 59 | [Middle School 2nd Year (Respect Everyone's Universe)](https://open.spotify.com/track/54JLvGY4q0rsPjbMVvX8HJ) | Kim Chang-Wan, Changbin | 5,498,443 | 1,705 | 16,601 |
+| 60 | [Goodbye](https://open.spotify.com/track/0QMz125TrfcQgIw52A3b7a) | Stray Kids | 5,352,612 | 23,271 | 176,161 |
+| 61 | [BABY](https://open.spotify.com/track/5hfqzdorco41BCVvJJFQfl) | Stray Kids | 5,200,911 | 18,840 | 151,063 |
+| 62 | [You…Like the wind](https://open.spotify.com/track/1GSWFtZVqnu7iIZPT8ovDM) | Yoon Jisung, Changbin | 4,614,118 | 1,960 | 20,045 |
+| 63 | [MIC&BRUSH](https://open.spotify.com/track/3h6kvdDczFSkIrcEOdRyTE) | Stray Kids | 4,537,430 | 18,943 | 154,667 |
+| 64 | [ReawakeR -English TV ver.- (feat. Felix of Stray Kids)](https://open.spotify.com/track/0EeObg84Go4u3JxB7PUwmp) | LiSA, Felix | 4,532,842 | 3,145 | 22,838 |
+| 65 | [Don’t Say](https://open.spotify.com/track/7vWb889LhNVjIqji3lJZNb) | Stray Kids | 4,483,575 | 19,298 | 158,099 |
+| 66 | [The Little Things](https://open.spotify.com/track/6qY41KgIJAaEkWq80mx0vw) | Stray Kids | 3,749,318 | 13,016 | — |
+| 67 | [Into The Current](https://open.spotify.com/track/0q6r12Fp0O4uzBUTMBMxre) | Stray Kids | 3,697,062 | 15,684 | — |
+| 68 | [Still here](https://open.spotify.com/track/1bpPBNlzoK8ihJ8C2p8ZhX) | Stray Kids | 3,221,403 | 11,895 | — |
+| 69 | [Limbo (Live)](https://open.spotify.com/track/2khETXPMAQ4noxnk6vd82T) | Stray Kids | 2,986,309 | 11,921 | — |
+| 70 | [PERFUME](https://open.spotify.com/track/0N29SZJG3H51ykVwPFmsLc) | Stray Kids | 2,856,311 | 11,808 | 94,431 |
+| 71 | [FOR.EVER](https://open.spotify.com/track/5grpTgUmaIpFr0wOqELYgG) | Seungmin | 2,781,119 | 45,988 | 361,415 |
+| 72 | [My Name](https://open.spotify.com/track/0RXXnzoq8YjYVySeU8aQ9c) | Stray Kids | 2,708,723 | 8,357 | — |
+| 73 | [GUILTY PLEASURE](https://open.spotify.com/track/2juf9ePyItPtxRikXNIuI6) | I.N | 2,312,683 | 15,808 | 121,987 |
+| 74 | [Hug Me (Live)](https://open.spotify.com/track/0ZodePAbTlCnYHG4unq4yP) | Stray Kids | 1,725,361 | 4,637 | — |
+| 75 | [Want so BAD](https://open.spotify.com/track/0D8MhhwPxTOxsJpX4HiDI3) | Stray Kids | 1,676,634 | 123,691 | — |
+| 76 | [VOLCANO](https://open.spotify.com/track/6KT5T2Y0aMq0cNqN4ZoRMw) | Stray Kids | 1,207,809 | 86,337 | — |
+| 77 | [Here Always - Instrumental](https://open.spotify.com/track/6W0opcAxxH4LmLjiyafIyl) | Seungmin | 1,132,122 | 812 | 3,645 |
+| 78 | [START! - Instrumental](https://open.spotify.com/track/7xUu5XhIGzuZspFp5v3VqG) | Lee Know, Seungmin, I.N | 1,005,224 | 1,529 | 12,111 |
+| 79 | [DANG](https://open.spotify.com/track/7uhtPHuXYk69hypq59c4dE) | Hyunjin | 976,478 | 205,402 | — |
+| 80 | [Maybe](https://open.spotify.com/track/3XtZ4hCw04HRpB28qYCrIo) | Stray Kids | 956,070 | 68,022 | — |
+| 81 | [Quill Pen](https://open.spotify.com/track/2898PUPdQBY8LxKteqvdjq) | Hyunjin | 931,918 | 83,154 | 737,990 |
+| 82 | [Miserable (You & Me)](https://open.spotify.com/track/1XyBOzoCoPWieVz47Htbna) | Stray Kids | 826,185 | 56,568 | — |
+| 83 | [13](https://open.spotify.com/track/45w4ijATlRDIU5ron6YLB6) | Stray Kids | 791,272 | 54,873 | — |
+| 84 | [Hold On](https://open.spotify.com/track/6IuZVQKAE0H2Upm99CccqF) | Stray Kids | 772,892 | 52,692 | — |
+| 85 | [Contradicting](https://open.spotify.com/track/4zEbYpr9IaB8ixXxb3mlaM) | Stray Kids | 765,732 | 55,751 | — |
+| 86 | [Eternity](https://open.spotify.com/track/6fbliJaO2douc0crdDpsC8) | Stray Kids | 727,359 | 54,931 | — |
+| 87 | [untitled](https://open.spotify.com/track/38G937BIrO9oyFwxqX45sR) | I.N, Hyunjin | 668,000 | 49,630 | 489,232 |
+| 88 | [Close to You - Instrumental](https://open.spotify.com/track/0xPvtBJUdCkmpsrZlRgzlK) | Seungmin | 640,588 | 411 | 2,802 |
+| 89 | [Snain](https://open.spotify.com/track/651ldU9ecj9spcGNPhSBYE) | Changbin, Felix, Seungmin | 635,030 | 44,148 | 452,507 |
+| 90 | [long for you](https://open.spotify.com/track/5VaIUPIOxXa9BpgyuAdVOe) | Stray Kids | 631,317 | 42,722 | — |
+| 91 | [Human](https://open.spotify.com/track/39XDNXUTdqRsVVp8yVSxub) | HAN | 607,797 | 56,123 | 476,901 |
+| 92 | [hey you](https://open.spotify.com/track/21yi7rUSpIbfFPzPJ0Bv6x) | Stray Kids | 595,557 | 45,382 | — |
+| 93 | [1, 2, 3, 4, 5](https://open.spotify.com/track/2tiBhQuWi6A7EZBPfCEBqz) | HAN, BAE | 583,387 | 45,086 | 437,892 |
+| 94 | [All I Want Is You (Would You Marry Me? : Original Television Soundtrack) (Instrumental)](https://open.spotify.com/track/4a1iTLDaPc2zr4aFytWdlk) | Seungmin | 569,255 | 304 | 2,358 |
+| 95 | [Phobia - Inst.](https://open.spotify.com/track/7csvC3x3v0I71Wx0RVcWNQ) | Seungmin | 550,633 | 386 | 5,648 |
+| 96 | [Respirator](https://open.spotify.com/track/4UTDwgAB3ouXwD2HuKsos4) | HAN, Seungmin | 546,797 | 40,201 | 414,474 |
+| 97 | [Black Hole](https://open.spotify.com/track/5CCokmDlqgMI5t2OXOG5mE) | Stray Kids | 546,504 | 33,530 | — |
+| 98 | [Updraft - Instrumental](https://open.spotify.com/track/7qWwaYtPNXos5svnSWM7M8) | HAN | 544,214 | 768 | 6,096 |
+| 99 | [ReawakeR -Instrumental- (feat. Felix of Stray Kids)](https://open.spotify.com/track/7rEuqqvCbycwOfXy4lKBMp) | LiSA, Felix | 504,919 | 463 | 3,127 |
+| 100 | [Let It Show (Instrumental)](https://open.spotify.com/track/7DtkUGsPCKRRGXbWyaOE4M) | HAN | 417,805 | 443 | 8,389 |
 
 ## Top 50 by daily streams
 
-Streams gained from 2026-12-24 to 2026-12-25, among all 103 tracked songs. The change compares them with the streams gained the day before.
+Streams gained from 2026-12-25 to 2026-12-26, among all 103 tracked songs. The change compares them with the streams gained the day before.
 
 | # | Song | Artist | Daily streams | Change from the day before | Total streams |
 |--:|:--|:--|--:|--:|--:|
-| 1 | [DANG](https://open.spotify.com/track/7uhtPHuXYk69hypq59c4dE) | Hyunjin | 224,328 | — | 771,076 |
-| 2 | [Want so BAD](https://open.spotify.com/track/0D8MhhwPxTOxsJpX4HiDI3) | Stray Kids | 150,059 | -5,087 (-3.28%) | 1,552,943 |
-| 3 | [VOLCANO](https://open.spotify.com/track/6KT5T2Y0aMq0cNqN4ZoRMw) | Stray Kids | 106,517 | -5,592 (-4.99%) | 1,121,472 |
-| 4 | [Quill Pen](https://open.spotify.com/track/2898PUPdQBY8LxKteqvdjq) | Hyunjin | 95,014 | +2,468 (+2.67%) | 848,764 |
-| 5 | [back to life](https://open.spotify.com/track/0JvJ526shHypEYoxFuU54V) | HAN | 85,396 | +1,287 (+1.53%) | 24,174,891 |
-| 6 | [Maybe](https://open.spotify.com/track/3XtZ4hCw04HRpB28qYCrIo) | Stray Kids | 79,456 | -7,230 (-8.34%) | 888,048 |
-| 7 | [Slow It Down](https://open.spotify.com/track/381koCmG9eapKdQcRnlRJO) | Felix | 73,985 | +1,712 (+2.37%) | 15,177,489 |
-| 8 | [Miserable (You & Me)](https://open.spotify.com/track/1XyBOzoCoPWieVz47Htbna) | Stray Kids | 72,148 | -1,757 (-2.38%) | 769,617 |
-| 9 | [NO RETURN](https://open.spotify.com/track/0NGsyPI6OaToB8UJVUCOCE) | I.N | 70,978 | -2,091 (-2.86%) | 6,525,952 |
-| 10 | [ReawakeR (feat. Felix of Stray Kids)](https://open.spotify.com/track/2rOUaQ1TGj7wZdHdn9UgTL) | LiSA, Felix of Stray Kids | 69,136 | +92 (+0.13%) | 115,299,891 |
-| 11 | [Contradicting](https://open.spotify.com/track/4zEbYpr9IaB8ixXxb3mlaM) | Stray Kids | 66,480 | -6,018 (-8.30%) | 709,981 |
-| 12 | [Eternity](https://open.spotify.com/track/6fbliJaO2douc0crdDpsC8) | Stray Kids | 66,298 | -3,743 (-5.34%) | 672,428 |
-| 13 | [13](https://open.spotify.com/track/45w4ijATlRDIU5ron6YLB6) | Stray Kids | 64,795 | -7,299 (-10.12%) | 736,399 |
-| 14 | [LOVER](https://open.spotify.com/track/0Y3PfZNRWl9x1sR50310x0) | Stray Kids | 63,006 | +997 (+1.61%) | 10,962,092 |
-| 15 | [Hold On](https://open.spotify.com/track/6IuZVQKAE0H2Upm99CccqF) | Stray Kids | 62,476 | -4,321 (-6.47%) | 720,200 |
-| 16 | [Human](https://open.spotify.com/track/39XDNXUTdqRsVVp8yVSxub) | HAN | 62,426 | +4,699 (+8.14%) | 551,674 |
-| 17 | [Unfair (Felix)](https://open.spotify.com/track/15fpZUMOQD9ONTjxITFXFT) | Stray Kids | 59,447 | +4,470 (+8.13%) | 97,821,074 |
-| 18 | [untitled](https://open.spotify.com/track/38G937BIrO9oyFwxqX45sR) | I.N, Hyunjin | 55,051 | -4,262 (-7.19%) | 618,370 |
-| 19 | [hey you](https://open.spotify.com/track/21yi7rUSpIbfFPzPJ0Bv6x) | Stray Kids | 53,717 | -5,072 (-8.63%) | 550,175 |
-| 20 | [Snain](https://open.spotify.com/track/651ldU9ecj9spcGNPhSBYE) | Changbin, Felix, Seungmin | 51,725 | -8,948 (-14.75%) | 590,882 |
-| 21 | [ESCAPE (Bang Chan & Hyunjin)](https://open.spotify.com/track/5v6c5XtD3zKPvgUknF7h9K) | Stray Kids | 51,669 | +677 (+1.33%) | 71,951,194 |
-| 22 | [long for you](https://open.spotify.com/track/5VaIUPIOxXa9BpgyuAdVOe) | Stray Kids | 51,513 | -7,285 (-12.39%) | 588,595 |
-| 23 | [FOR.EVER](https://open.spotify.com/track/5grpTgUmaIpFr0wOqELYgG) | Seungmin | 50,895 | +50 (+0.10%) | 2,735,131 |
-| 24 | [1, 2, 3, 4, 5](https://open.spotify.com/track/2tiBhQuWi6A7EZBPfCEBqz) | HAN, BAE | 50,386 | -1,041 (-2.02%) | 538,301 |
-| 25 | [Truman (HAN & Felix)](https://open.spotify.com/track/4DEbsCe0w8CrwdMm8WpdzO) | Stray Kids | 49,593 | +2,965 (+6.36%) | 77,385,890 |
-| 26 | [Hold my hand (HAN)](https://open.spotify.com/track/6U9CTAof4KBnyzDt8OYY75) | Stray Kids | 47,825 | +3,829 (+8.70%) | 65,270,004 |
-| 27 | [Respirator](https://open.spotify.com/track/4UTDwgAB3ouXwD2HuKsos4) | HAN, Seungmin | 46,829 | -4,461 (-8.70%) | 506,596 |
-| 28 | [Railway (Bang Chan)](https://open.spotify.com/track/3sN9AWbeDXQ0AeRlfyriX2) | Stray Kids | 46,635 | -1,773 (-3.66%) | 85,762,327 |
-| 29 | [Youth (Lee Know)](https://open.spotify.com/track/6fOLPHRGb6putSY6xFk45t) | Stray Kids | 43,716 | +2,124 (+5.11%) | 61,274,954 |
-| 30 | [Black Hole](https://open.spotify.com/track/5CCokmDlqgMI5t2OXOG5mE) | Stray Kids | 41,438 | -4,932 (-10.64%) | 512,974 |
-| 31 | [CINEMA (Lee Know & Seungmin)](https://open.spotify.com/track/2StQuhn6KdemQlwsvLgwBy) | Stray Kids | 39,335 | -384 (-0.97%) | 48,961,622 |
-| 32 | [Rush (feat. PinkPantheress & Hyunjin of Stray Kids)](https://open.spotify.com/track/12qq70vp6hMUikpAyeyDPc) | Troye Sivan, PinkPantheress, Hyunjin | 38,405 | +5,947 (+18.32%) | 69,772,507 |
-| 33 | [Roman Empire](https://open.spotify.com/track/5iYtGMxoTGFGJJtNGefnxt) | Stray Kids | 37,850 | +2,256 (+6.34%) | 8,032,653 |
-| 34 | [So Good (Hyunjin)](https://open.spotify.com/track/18CEEhZoQBHBiGfGANm0zJ) | Stray Kids | 34,448 | +523 (+1.54%) | 72,059,066 |
-| 35 | [Burnin’ Tires (Changbin & I.N)](https://open.spotify.com/track/4Sz5KwMxHQnJPf64wJW5aq) | Stray Kids | 33,561 | +2,070 (+6.57%) | 47,794,325 |
-| 36 | [HALLUCINATION (I.N)](https://open.spotify.com/track/6tVyzdoIKEtPQmhC1oZB7d) | Stray Kids | 33,098 | +4,299 (+14.93%) | 55,601,602 |
-| 37 | [Raining stars](https://open.spotify.com/track/2PloaQw7yKtblu7k2UGU2f) | Stray Kids | 31,223 | -942 (-2.93%) | 6,937,054 |
-| 38 | [Maknae On Top (I.N)](https://open.spotify.com/track/1J0qupz0gVGSB5jcRY35tL) | Stray Kids, I.N, Bang Chan, Changbin | 25,851 | -398 (-1.52%) | 55,541,332 |
-| 39 | [Goodbye](https://open.spotify.com/track/0QMz125TrfcQgIw52A3b7a) | Stray Kids | 25,711 | -1,085 (-4.05%) | 5,329,341 |
-| 40 | [can't love (feat. HAN (Stray Kids))](https://open.spotify.com/track/1ZuQU3QRHK6NERlaStE0kJ) | can't be blue, HAN | 25,232 | -2,774 (-9.91%) | 9,647,269 |
-| 41 | [As we are (Seungmin)](https://open.spotify.com/track/1QhF4HWFQ3YFzFOuWUpDP0) | Stray Kids | 24,704 | +294 (+1.20%) | 41,269,406 |
-| 42 | [Limbo (Lee Know)](https://open.spotify.com/track/0nuXhivBOFDiriWCpdyU93) | Stray Kids | 23,290 | +1,473 (+6.75%) | 51,041,192 |
-| 43 | [Drive (Bang Chan, Lee Know)](https://open.spotify.com/track/0hLvtmoexLKl14LrzxOYRt) | Stray Kids | 23,187 | +1,403 (+6.44%) | 52,919,162 |
-| 44 | [Phobia](https://open.spotify.com/track/4LMJ8X3a5hNA508YBUJnie) | Seungmin | 22,965 | -165 (-0.71%) | 33,113,200 |
-| 45 | [Don’t Say](https://open.spotify.com/track/7vWb889LhNVjIqji3lJZNb) | Stray Kids | 22,581 | -1,412 (-5.89%) | 4,464,277 |
-| 46 | [MIC&BRUSH](https://open.spotify.com/track/3h6kvdDczFSkIrcEOdRyTE) | Stray Kids | 22,031 | -2,397 (-9.81%) | 4,518,487 |
-| 47 | [Deep end (Felix)](https://open.spotify.com/track/3VMeAc0SlgLaS9RzA8TSxH) | Stray Kids | 21,963 | +539 (+2.52%) | 59,210,282 |
-| 48 | [REV IT UP](https://open.spotify.com/track/4SRazOO5fe9euHlRcCajIs) | Stray Kids | 21,924 | +659 (+3.10%) | 7,575,980 |
-| 49 | [BABY](https://open.spotify.com/track/5hfqzdorco41BCVvJJFQfl) | Stray Kids | 21,072 | -2,498 (-10.60%) | 5,182,071 |
-| 50 | [Mirror Mirror](https://open.spotify.com/track/59WuWdDH06AYXgdoMENEa3) | F.HERO, MILLI, Changbin | 20,574 | +12 (+0.06%) | 82,969,172 |
+| 1 | [DANG](https://open.spotify.com/track/7uhtPHuXYk69hypq59c4dE) | Hyunjin | 205,402 | -18,926 (-8.44%) | 976,478 |
+| 2 | [Want so BAD](https://open.spotify.com/track/0D8MhhwPxTOxsJpX4HiDI3) | Stray Kids | 123,691 | -26,368 (-17.57%) | 1,676,634 |
+| 3 | [VOLCANO](https://open.spotify.com/track/6KT5T2Y0aMq0cNqN4ZoRMw) | Stray Kids | 86,337 | -20,180 (-18.95%) | 1,207,809 |
+| 4 | [Quill Pen](https://open.spotify.com/track/2898PUPdQBY8LxKteqvdjq) | Hyunjin | 83,154 | -11,860 (-12.48%) | 931,918 |
+| 5 | [back to life](https://open.spotify.com/track/0JvJ526shHypEYoxFuU54V) | HAN | 78,497 | -6,899 (-8.08%) | 24,253,388 |
+| 6 | [Maybe](https://open.spotify.com/track/3XtZ4hCw04HRpB28qYCrIo) | Stray Kids | 68,022 | -11,434 (-14.39%) | 956,070 |
+| 7 | [Slow It Down](https://open.spotify.com/track/381koCmG9eapKdQcRnlRJO) | Felix | 66,991 | -6,994 (-9.45%) | 15,244,480 |
+| 8 | [NO RETURN](https://open.spotify.com/track/0NGsyPI6OaToB8UJVUCOCE) | I.N | 64,868 | -6,110 (-8.61%) | 6,590,820 |
+| 9 | [ReawakeR (feat. Felix of Stray Kids)](https://open.spotify.com/track/2rOUaQ1TGj7wZdHdn9UgTL) | LiSA, Felix of Stray Kids | 62,470 | -6,666 (-9.64%) | 115,362,361 |
+| 10 | [Miserable (You & Me)](https://open.spotify.com/track/1XyBOzoCoPWieVz47Htbna) | Stray Kids | 56,568 | -15,580 (-21.59%) | 826,185 |
+| 11 | [Human](https://open.spotify.com/track/39XDNXUTdqRsVVp8yVSxub) | HAN | 56,123 | -6,303 (-10.10%) | 607,797 |
+| 12 | [Contradicting](https://open.spotify.com/track/4zEbYpr9IaB8ixXxb3mlaM) | Stray Kids | 55,751 | -10,729 (-16.14%) | 765,732 |
+| 13 | [Eternity](https://open.spotify.com/track/6fbliJaO2douc0crdDpsC8) | Stray Kids | 54,931 | -11,367 (-17.15%) | 727,359 |
+| 14 | [13](https://open.spotify.com/track/45w4ijATlRDIU5ron6YLB6) | Stray Kids | 54,873 | -9,922 (-15.31%) | 791,272 |
+| 15 | [Unfair (Felix)](https://open.spotify.com/track/15fpZUMOQD9ONTjxITFXFT) | Stray Kids | 54,138 | -5,309 (-8.93%) | 97,875,212 |
+| 16 | [Hold On](https://open.spotify.com/track/6IuZVQKAE0H2Upm99CccqF) | Stray Kids | 52,692 | -9,784 (-15.66%) | 772,892 |
+| 17 | [LOVER](https://open.spotify.com/track/0Y3PfZNRWl9x1sR50310x0) | Stray Kids | 52,682 | -10,324 (-16.39%) | 11,014,774 |
+| 18 | [untitled](https://open.spotify.com/track/38G937BIrO9oyFwxqX45sR) | I.N, Hyunjin | 49,630 | -5,421 (-9.85%) | 668,000 |
+| 19 | [ESCAPE (Bang Chan & Hyunjin)](https://open.spotify.com/track/5v6c5XtD3zKPvgUknF7h9K) | Stray Kids | 46,631 | -5,038 (-9.75%) | 71,997,825 |
+| 20 | [FOR.EVER](https://open.spotify.com/track/5grpTgUmaIpFr0wOqELYgG) | Seungmin | 45,988 | -4,907 (-9.64%) | 2,781,119 |
+| 21 | [Truman (HAN & Felix)](https://open.spotify.com/track/4DEbsCe0w8CrwdMm8WpdzO) | Stray Kids | 45,464 | -4,129 (-8.33%) | 77,431,354 |
+| 22 | [hey you](https://open.spotify.com/track/21yi7rUSpIbfFPzPJ0Bv6x) | Stray Kids | 45,382 | -8,335 (-15.52%) | 595,557 |
+| 23 | [1, 2, 3, 4, 5](https://open.spotify.com/track/2tiBhQuWi6A7EZBPfCEBqz) | HAN, BAE | 45,086 | -5,300 (-10.52%) | 583,387 |
+| 24 | [Hold my hand (HAN)](https://open.spotify.com/track/6U9CTAof4KBnyzDt8OYY75) | Stray Kids | 45,082 | -2,743 (-5.74%) | 65,315,086 |
+| 25 | [Snain](https://open.spotify.com/track/651ldU9ecj9spcGNPhSBYE) | Changbin, Felix, Seungmin | 44,148 | -7,577 (-14.65%) | 635,030 |
+| 26 | [Railway (Bang Chan)](https://open.spotify.com/track/3sN9AWbeDXQ0AeRlfyriX2) | Stray Kids | 43,655 | -2,980 (-6.39%) | 85,805,982 |
+| 27 | [long for you](https://open.spotify.com/track/5VaIUPIOxXa9BpgyuAdVOe) | Stray Kids | 42,722 | -8,791 (-17.07%) | 631,317 |
+| 28 | [Respirator](https://open.spotify.com/track/4UTDwgAB3ouXwD2HuKsos4) | HAN, Seungmin | 40,201 | -6,628 (-14.15%) | 546,797 |
+| 29 | [Youth (Lee Know)](https://open.spotify.com/track/6fOLPHRGb6putSY6xFk45t) | Stray Kids | 39,263 | -4,453 (-10.19%) | 61,314,217 |
+| 30 | [CINEMA (Lee Know & Seungmin)](https://open.spotify.com/track/2StQuhn6KdemQlwsvLgwBy) | Stray Kids | 36,302 | -3,033 (-7.71%) | 48,997,924 |
+| 31 | [Rush (feat. PinkPantheress & Hyunjin of Stray Kids)](https://open.spotify.com/track/12qq70vp6hMUikpAyeyDPc) | Troye Sivan, PinkPantheress, Hyunjin | 34,006 | -4,399 (-11.45%) | 69,806,513 |
+| 32 | [Black Hole](https://open.spotify.com/track/5CCokmDlqgMI5t2OXOG5mE) | Stray Kids | 33,530 | -7,908 (-19.08%) | 546,504 |
+| 33 | [Roman Empire](https://open.spotify.com/track/5iYtGMxoTGFGJJtNGefnxt) | Stray Kids | 33,044 | -4,806 (-12.70%) | 8,065,697 |
+| 34 | [So Good (Hyunjin)](https://open.spotify.com/track/18CEEhZoQBHBiGfGANm0zJ) | Stray Kids | 31,953 | -2,495 (-7.24%) | 72,091,019 |
+| 35 | [HALLUCINATION (I.N)](https://open.spotify.com/track/6tVyzdoIKEtPQmhC1oZB7d) | Stray Kids | 30,265 | -2,833 (-8.56%) | 55,631,867 |
+| 36 | [Burnin’ Tires (Changbin & I.N)](https://open.spotify.com/track/4Sz5KwMxHQnJPf64wJW5aq) | Stray Kids | 30,181 | -3,380 (-10.07%) | 47,824,506 |
+| 37 | [Raining stars](https://open.spotify.com/track/2PloaQw7yKtblu7k2UGU2f) | Stray Kids | 28,560 | -2,663 (-8.53%) | 6,965,614 |
+| 38 | [Maknae On Top (I.N)](https://open.spotify.com/track/1J0qupz0gVGSB5jcRY35tL) | Stray Kids, I.N, Bang Chan, Changbin | 23,527 | -2,324 (-8.99%) | 55,564,859 |
+| 39 | [Goodbye](https://open.spotify.com/track/0QMz125TrfcQgIw52A3b7a) | Stray Kids | 23,271 | -2,440 (-9.49%) | 5,352,612 |
+| 40 | [As we are (Seungmin)](https://open.spotify.com/track/1QhF4HWFQ3YFzFOuWUpDP0) | Stray Kids | 22,862 | -1,842 (-7.46%) | 41,292,268 |
+| 41 | [can't love (feat. HAN (Stray Kids))](https://open.spotify.com/track/1ZuQU3QRHK6NERlaStE0kJ) | can't be blue, HAN | 22,309 | -2,923 (-11.58%) | 9,669,578 |
+| 42 | [Drive (Bang Chan, Lee Know)](https://open.spotify.com/track/0hLvtmoexLKl14LrzxOYRt) | Stray Kids | 20,877 | -2,310 (-9.96%) | 52,940,039 |
+| 43 | [Limbo (Lee Know)](https://open.spotify.com/track/0nuXhivBOFDiriWCpdyU93) | Stray Kids | 20,513 | -2,777 (-11.92%) | 51,061,705 |
+| 44 | [Phobia](https://open.spotify.com/track/4LMJ8X3a5hNA508YBUJnie) | Seungmin | 20,469 | -2,496 (-10.87%) | 33,133,669 |
+| 45 | [Deep end (Felix)](https://open.spotify.com/track/3VMeAc0SlgLaS9RzA8TSxH) | Stray Kids | 19,799 | -2,164 (-9.85%) | 59,230,081 |
+| 46 | [Don’t Say](https://open.spotify.com/track/7vWb889LhNVjIqji3lJZNb) | Stray Kids | 19,298 | -3,283 (-14.54%) | 4,483,575 |
+| 47 | [Mirror Mirror](https://open.spotify.com/track/59WuWdDH06AYXgdoMENEa3) | F.HERO, MILLI, Changbin | 19,257 | -1,317 (-6.40%) | 82,988,429 |
+| 48 | [REV IT UP](https://open.spotify.com/track/4SRazOO5fe9euHlRcCajIs) | Stray Kids | 18,966 | -2,958 (-13.49%) | 7,594,946 |
+| 49 | [MIC&BRUSH](https://open.spotify.com/track/3h6kvdDczFSkIrcEOdRyTE) | Stray Kids | 18,943 | -3,088 (-14.02%) | 4,537,430 |
+| 50 | [BABY](https://open.spotify.com/track/5hfqzdorco41BCVvJJFQfl) | Stray Kids | 18,840 | -2,232 (-10.59%) | 5,200,911 |
 
 ## Data
 
